@@ -19,6 +19,7 @@ int main()
         star++;
         space--;
 
+        
     }
      star=n-1;
      space=1;
